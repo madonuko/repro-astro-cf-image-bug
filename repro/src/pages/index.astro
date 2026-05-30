@@ -1,0 +1,17 @@
+---
+import logo from "../assets/terra.webp";
+import { Image } from "astro:assets";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Repro</title>
+  </head>
+  <body>
+    <h1>Astro Cloudflare Image Repro</h1>
+    <p>Build fails in optimized images with ENOENT on dist/_astro input.</p>
+    <Image src={logo} alt="Terra logo" width={320} />
+  </body>
+</html>

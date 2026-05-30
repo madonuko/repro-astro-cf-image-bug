@@ -1,0 +1,3 @@
+[submodule "terrapkg-docs"]
+	path = terrapkg-docs
+	url = https://github.com/terrapkg/docs.git

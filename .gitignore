@@ -1,0 +1,5 @@
+# Repro build/dependency artifacts
+repro/node_modules/
+repro/dist/
+repro/.astro/
+repro/.wrangler/
